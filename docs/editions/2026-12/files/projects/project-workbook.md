@@ -220,17 +220,17 @@ Response:
 
 ## Your next 90 days
 
-Use T12 for part six. Work backward from your earliest deadline. A request remains open until the provider confirms it. Keep the resource owner and verifier distinct.
+Use T12 for part six. Work back from the earliest deadline. Reserve time you control. Keep requests open until confirmed. Name any checks that need independent review.
 
 **T12.1  Decision**  [Give your cutoff, decision-maker, deadline, evidence and reason.]
 
 Response:
 
-**T12.2  Commitments**  [For each request name its owner, provider, amount and dated status.]
+**T12.2  Commitments**  [Who provides what? Give the owner, dated status and work displaced.]
 
 Response:
 
-**T12.3  Days 1–30**  [Write the first request. Check the starting measure and staffing before the deadline.]
+**T12.3  Days 1–30**  [Date your first action or request. Check the baseline and cover. If time is lost, what can you still show?]
 
 Response:
 
@@ -238,7 +238,7 @@ Response:
 
 Response:
 
-**T12.5  Days 61–90**  [Check outcomes for each affected group. Who acts on a problem?]
+**T12.5  Days 61–90**  [Who still waits? Compare results and costs. Decide or recommend the next step.]
 
 Response:
 

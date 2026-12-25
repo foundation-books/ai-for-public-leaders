@@ -8,6 +8,8 @@ Use the [fillable Word forms](editable-toolkit.docx), [editable text](editable-t
 
 ## Find a question worth asking
 
+For the first row, read Singapore’s Pair case on p. 8. Try Exercise 1.2, “Read an adoption claim” (p. 13). Use the six questions in “A short quality check for any recommendation” (p. 13) to check your recommendation.
+
 The [appointment desk example](action-plan.md#a-worked-example-at-the-appointment-desk) starts with two versions of a guide in Chapter 3 · p. 49. A draft reply to a May 2 request sends a caller to Desk A. Since May 1, Desk B handles duplicates. Desk A can refer the caller. A supervisor wants to know whether a drafting aid would do better than a dated reply template.
 
 Choose a row that matches your decision. Use the printed pages and exercise numbers to find the examples. Try the exercise before reading the model answer. Which part of the opening case carries over to the appointment desk or your work? Record the action in the field shown in the last column.

@@ -6,6 +6,8 @@ Choose a task you know and a decision someone could make about it. A useful star
 
 Use the [fillable Word worksheet](90-day-plan.docx) or copy the [blank plan](#draft-your-plan). The [appointment desk example](#a-worked-example-at-the-appointment-desk) shows how the decisions fit together. If you start with a book case, adapt the question and method to your workplace. Replace the facts, costs, authority and dates with your own. Label assumptions and leave unconfirmed commitments open.
 
+If you control the time, enter your first action on the worksheet and reserve it on your calendar. If an urgent repair takes that time, record what will move and what you can still show at the review. Keep any request for outside help open until someone qualified agrees.
+
 ## Keep one record
 
 Save the result of each exercise in the same file. Use the printed page numbers beside each project, exercise and worked case. Try each exercise before opening its model answer.

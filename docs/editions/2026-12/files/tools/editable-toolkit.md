@@ -54,7 +54,7 @@ Response:
 
 Response:
 
-**T02.2. Information at each step.** Which source and version does each person use, and why? Show where information goes, who has access and which passages the assistant receives through retrieval or directly.
+**T02.2. Information at each step.** Which source and version does each person use, and why? Show where information goes and who has access. Which passages can you confirm reached the assistant directly or through retrieval? Mark the rest unknown.
 
 Response:
 
@@ -88,7 +88,7 @@ Response:
 
 **Example and practice.** In Table 5.9, the full wait for PX2 is unknown. What changes when a dispatch record arrives in Exercise 5.1? For staff cover at handover, see Table 17.7.
 
-**Limit.** Ask specialists to validate access, security and legal requirements.
+**Limit.** Who is qualified to check access, security and legal requirements? Have they agreed? If help is missing, what must wait and when will you check again?
 
 **T03.1. Purpose and sources.** Name the stage and evidence available at the cutoff. What does each source mean? Record its owner, version and period.
 
@@ -106,7 +106,7 @@ Response:
 
 Response:
 
-**T03.5. People.** Which service, technical, review and support duties need cover? Check protected time against the roster.
+**T03.5. People.** Which service, technical, review and support duties can one person cover? Which checks need an independent reviewer? Check protected time against a calendar or roster. Who can cover an absence? What must wait if nobody can?
 
 Response:
 
@@ -146,7 +146,7 @@ Response:
 
 Response:
 
-**T04.5. Capability to retain.** Which skill and asset will the receiving team keep? Who is responsible for them? Ask the team to demonstrate a change or recovery without the supplier. What would count as success?
+**T04.5. Capability to retain.** Which skills and assets must you keep, and who is responsible for them? Without the supplier, can you finish a sample task elsewhere? If you must also change or restore the application on your own, demonstrate that separately. What counts as success?
 
 Response:
 
@@ -266,7 +266,7 @@ Response:
 
 Response:
 
-**T07.7. Specialist checks.** Who investigates the effects, checks permissions and decides on remedies? Give the specialist a deadline and name the evidence needed.
+**T07.7. Specialist checks.** Who investigates the effects, checks permissions and decides on remedies? Which checks need a specialist? Name the evidence and deadline. Has someone qualified agreed? If not, what must wait and when will you ask again?
 
 Response:
 
@@ -316,7 +316,7 @@ Response:
 
 ## T09. Supplier and exit questions
 
-**When to use.** Before purchase, handover or renewal, agree what the supplier must demonstrate. Involve procurement and legal specialists.
+**When to use.** Before purchase, handover or renewal, decide what the supplier must demonstrate. Who can give qualified purchasing and legal advice? Could a shared service or outside adviser help? Which missing promise in standard terms would rule out the offer?
 
 **Example and practice.** In the room-booking test, staff could open the guides but could not trace every source code. Use T09.6 for Exercise 13.5. What if the team passes every task but finishes late? Carry the test into the inquiry (MP3).
 
@@ -346,7 +346,7 @@ Response:
 
 Response:
 
-**T09.6. Handover and exit.** List assets, instructions and skills. Have the receiving team restore from scratch. Record the witness, time limit, elapsed time, task and fallback results. Who accepts or withholds acceptance? Record the defect, required repair and full retest.
+**T09.6. Handover and exit.** List assets, instructions and skills. Export a sample job with invented data and finish it elsewhere. For a full transfer, the recipient must also restore the application from scratch. Record the witness, time limit, elapsed time, task and fallback results. Who accepts or withholds acceptance? Record any defect, required repair and full retest.
 
 Response:
 
@@ -378,7 +378,7 @@ Response:
 
 Response:
 
-**T10.5. Monitoring and changes.** Name measures, frequency and test owner. Log source, model, supplier, prompt, retrieval or review changes. Keep the original. Append the new evidence, date, revised decision and action. What must wait if cover falls through?
+**T10.5. Monitoring and changes.** Name measures, frequency and test owner. Record the date, product, instructions, permitted inputs, visible settings and result. Log source, model, supplier, prompt, retrieval or review changes. Mark hidden details unknown. Keep the original. Append dated evidence, revised decision and action. What must wait if cover falls through?
 
 Response:
 
@@ -438,11 +438,11 @@ Response:
 
 Response:
 
-**T12.2. Conditions and owner.** For each condition, name the action owner and who provides staff, time, access or evidence. Mark it requested or confirmed, with a date and supporting record. What work will move? When will you check again?
+**T12.2. Conditions and owner.** For each condition, name the action owner and who provides staff, time, access or evidence. Mark each commitment requested or confirmed with a dated record. If you control the time, book it on your calendar. What will you set aside? When will you check again?
 
 Response:
 
-**T12.3. Days 1–30.** Draft and date the first request. Check the need and baseline (MP1), handoff (MP2), permission and staff cover. What can start now? If a fact is missing, who can establish it by the earliest deadline?
+**T12.3. Days 1–30.** Write and date your first action or request. Check the need and baseline (MP1), handoff (MP2), permission and staff cover. What can start now? Who can verify missing facts by the earliest deadline? If an urgent repair takes your slot, which promise changes? What can you still show at the review?
 
 Response:
 
@@ -450,7 +450,7 @@ Response:
 
 Response:
 
-**T12.5. Days 61–90.** Compare observed results with the baseline. Who still waits or fares worse? Record costs and unresolved cases. If you only rehearsed, record that effects on users are unknown. What evidence would you need next? Ask the decision-maker to continue, narrow, revise, defer or stop. Set the next review.
+**T12.5. Days 61–90.** Compare observed results with the baseline. Who still waits or fares worse? Record costs and unresolved cases. If you only rehearsed, record that effects on users are unknown. What evidence would you need next? Decide within your authority or recommend whether to continue, narrow, revise, defer or stop. Set the next review.
 
 Response:
 
