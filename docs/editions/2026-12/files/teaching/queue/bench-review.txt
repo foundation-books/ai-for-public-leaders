@@ -1,0 +1,38 @@
+Can staff check every flag?
+Chapter 12 · Exercise 12.3 · T08
+
+Illustrative data for a fictional teaching case.
+
+Count benches once in four groups. Compare flags with the reference condition. Divide the available staff time by minutes per review and round down. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs. A fraction with a zero denominator is undefined.
+
+Book example · Use column D to try a change.
+C9  Flagged, priority (benches) = 18 (whole count)
+C10  Flagged, other (benches) = 18 (whole count)
+C11  Unflagged, priority (benches) = 6 (whole count)
+C12  Unflagged, other (benches) = 78 (whole count)
+C13  Available staff-minutes = 240 (zero or more)
+C14  Staff-minutes per review = 10 (greater than zero)
+
+Input validation
+C15 =IF(AND(COUNT(C9:C14)=6,MIN(C9:C14)>=0,MAX(C9:C14)<=1000000,C9=INT(C9),C10=INT(C10),C11=INT(C11),C12=INT(C12),C14>0),"Ready","Check inputs")
+
+With valid inputs, use these formulas in column C. Substitute D for C to compare.
+C16  Flagged benches = C9+C10  →  36
+C17  Priority benches = C9+C11  →  24
+C18  Precision among flags = IF(C16=0,"undefined",C9/C16)  →  50%
+C19  Recall among priority benches = IF(C17=0,"undefined",C9/C17)  →  75%
+C20  Review demand (staff-minutes) = C16*C14  →  360
+C21  Whole reviews available = INT(C13/C14)  →  24
+C22  Flags staff can review = MIN(C21,C16)  →  24
+C23  Flags left to check = C16-C22  →  12
+C24  Total benches = SUM(C9:C12)  →  120
+
+Check your work
+
+18 ÷ 36 = 50% precision. 18 ÷ 24 = 75% recall. 240 ÷ 10 gives 24 reviews, leaving 12 flags. At 12 minutes each, just 20 fit.
+
+Decision
+
+Which flags should the service owner check first? Record queue order and outcomes. The matrix cannot tell you exactly how many priority benches a partial review finds. Record who can act and which evidence is still missing.
+
+Source: Artificial Intelligence for Public Leaders, Foundation Books Project, December 2026. https://foundation-books.github.io/ai-for-public-leaders/ For original templates, credit the source and identify changes. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
