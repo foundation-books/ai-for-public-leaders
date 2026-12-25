@@ -200,7 +200,7 @@ Response:
 
 **Example and practice.** Education’s March decision allows preparation. Who can grant staff access or authorize public release? Try Exercise 9.1. In Exercise 9.6, who can reopen one case and who can suspend a rule?
 
-**Jurisdiction and delegation.** Name the institution, jurisdictions and applicable instrument. Record its version, status and reviewer. Who delegated the power, where is that recorded and what must wait?
+**Jurisdiction and delegation.** Name the organization and applicable jurisdictions. Cite the rule, policy, contract or delegation that grants authority. Record its version, status and reviewer. Who granted the authority? What must wait?
 
 Response:
 
@@ -432,7 +432,7 @@ Response:
 
 **Example and practice.** Compare the one-page park note with the full MP5 report. In Education’s action plan the extension decision comes before the model comparison. The replacement slot in Exercise 24.1 applies only to that exercise. Which commitments are still open in your case?
 
-**Limit.** Recommend one next stage. Separate national and institutional powers. A recommendation grants no authority.
+**Limit.** Recommend one next stage. What can the organization decide on its own? Does anyone else, such as a national regulator, have to approve it? A recommendation grants no authority.
 
 **T12.1. Decision and rationale.** State the decision, who can make it and the deadline. Explain the problem, baseline, strongest alternative, evidence and limits. Give the immediate request, staff hours, cash and review date.
 

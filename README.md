@@ -1,8 +1,8 @@
 # Artificial Intelligence for Public Leaders
 
-[Open the companion](https://foundation-books.github.io/ai-for-public-leaders/) · [Download all materials](https://github.com/foundation-books/ai-for-public-leaders/releases/download/ed-2026-12-v1.2.1/ai-for-public-leaders-2026-12-v1.2.1.zip) · [SHA-256 checksums](https://github.com/foundation-books/ai-for-public-leaders/releases/download/ed-2026-12-v1.2.1/SHA256SUMS.txt)
+[Open the companion](https://foundation-books.github.io/ai-for-public-leaders/) · [Download all materials](https://github.com/foundation-books/ai-for-public-leaders/releases/download/ed-2026-12-v1.2.2/ai-for-public-leaders-2026-12-v1.2.2.zip) · [SHA-256 checksums](https://github.com/foundation-books/ai-for-public-leaders/releases/download/ed-2026-12-v1.2.2/SHA256SUMS.txt)
 
-Foundation Books Project · December 2026 edition · v1.2.1 · December 25, 2026
+Foundation Books Project · December 2026 edition · v1.2.2 · December 25, 2026
 
 Extract the ZIP and open **start-here.html**. The materials work offline. No programming, login or AI account is required. Keep completed files on your own device.
 
@@ -12,6 +12,7 @@ Extract the ZIP and open **start-here.html**. The materials work offline. No pro
 - A project workbook and decision note, three cases, four calculations, six optional AI exercises, evidence library and a 45-minute class.
 - Two further classes and 48 discussion questions with facilitator notes for all 24 chapters.
 - The discussion guide uses the revised Chapter 3 title. All chapter numbers, pages and activities are unchanged.
+- Tools T06 and T12 now ask who granted the authority and which decisions need outside approval. Earlier responses remain usable.
 
 The book is self-contained. The collection follows its December 2026 edition and December 21 evidence cutoff. [See the file list](https://foundation-books.github.io/ai-for-public-leaders/editions/2026-12/manifest.json) and [earlier releases](CHANGELOG.md).
 
