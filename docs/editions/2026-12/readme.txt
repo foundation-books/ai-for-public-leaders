@@ -1,5 +1,5 @@
 Artificial Intelligence for Public Leaders
-Foundation Books Project · December 2026 edition · v1.2.0 · December 25, 2026
+Foundation Books Project · December 2026 edition · v1.2.1 · December 25, 2026
 
 Extract the entire ZIP into one folder. Open start-here.html in a browser. Keep the folder together. All exercises and local links work offline. The original publications, updates and public issue tracker need an internet connection.
 
