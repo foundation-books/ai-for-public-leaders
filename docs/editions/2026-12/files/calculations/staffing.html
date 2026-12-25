@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many posts can cover the work? · Artificial Intelligence for Public Leaders</title><link rel="stylesheet" href="../../assets/reader.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><nav aria-label="Companion"><a href="../../index.html">Foundation Books</a><a href="../../index.html#decide">Decision tools</a><a href="../../index.html#project">Projects</a><a href="../../evidence/index.html">Evidence</a><a href="../../corrections/index.html">Corrections</a></nav>
+<main id="main" class="read"><p class="k">Chapter 15 · W15 · T11</p><h1>How many posts can cover the work?</h1><p class="meta">Foundation Books Project · December 2026 edition · v1.1.0 · December 25, 2026</p><div class="paper"><p>Illustrative data for a fictional teaching case.</p>
+<p>Use the same quality standard for both routes. Include stewardship once per week. Round posts up and assisted cases down. The mixed route uses available qualified hours first. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs. Preparation saved cannot exceed manual hours per case. Count stewardship even if the mixed route has no assisted cases while the system is maintained.</p>
+<h2 id="start">Start</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Input</th>
+<th>Book example</th>
+<th>Condition</th>
+<th>My value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C9</td>
+<td>Cases per week</td>
+<td>100</td>
+<td>whole count</td>
+<td></td>
+</tr>
+<tr>
+<td>C10</td>
+<td>Manual hours per case</td>
+<td>4</td>
+<td>greater than zero</td>
+<td></td>
+</tr>
+<tr>
+<td>C11</td>
+<td>Preparation saved (h/case)</td>
+<td>1</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C12</td>
+<td>Validation (h/assisted case)</td>
+<td>0.25</td>
+<td>greater than zero</td>
+<td></td>
+</tr>
+<tr>
+<td>C13</td>
+<td>Stewardship (h/week)</td>
+<td>20</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C14</td>
+<td>Follow-up (h/week)</td>
+<td>0</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C15</td>
+<td>Hours per post per week</td>
+<td>40</td>
+<td>greater than zero</td>
+<td></td>
+</tr>
+<tr>
+<td>C16</td>
+<td>Qualified hours available</td>
+<td>25</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="calculate">Calculate</h2>
+<p>Use the cell labels to follow each formula on paper. INT rounds down. ROUNDUP rounds up. MIN chooses the smaller number. IF chooses the first result when the test holds and the second otherwise.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Result</th>
+<th>Formula for valid inputs</th>
+<th>Book check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C18</td>
+<td>Hours per assisted case</td>
+<td>C10-C11+C12</td>
+<td>3.25</td>
+</tr>
+<tr>
+<td>C19</td>
+<td>Manual route (h/week)</td>
+<td>C9*C10+C14</td>
+<td>400</td>
+</tr>
+<tr>
+<td>C20</td>
+<td>All assisted (h/week)</td>
+<td>C9*C18+C13+C14</td>
+<td>345</td>
+</tr>
+<tr>
+<td>C21</td>
+<td>Whole posts if all assisted</td>
+<td>ROUNDUP(C20/C15,0)</td>
+<td>9</td>
+</tr>
+<tr>
+<td>C22</td>
+<td>Validation needed (h/week)</td>
+<td>C9*C12</td>
+<td>25</td>
+</tr>
+<tr>
+<td>C23</td>
+<td>Enough qualified time?</td>
+<td>IF(C22&lt;=C16,"Yes","No")</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>C24</td>
+<td>Assisted within limit (cases)</td>
+<td>MIN(C9,INT(C16/C12))</td>
+<td>100</td>
+</tr>
+<tr>
+<td>C25</td>
+<td>Remaining manual cases</td>
+<td>C9-C24</td>
+<td>0</td>
+</tr>
+<tr>
+<td>C26</td>
+<td>Mixed route (h/week)</td>
+<td>C24<em>C18+C25</em>C10+C13+C14</td>
+<td>345</td>
+</tr>
+<tr>
+<td>C27</td>
+<td>Posts for mixed route</td>
+<td>ROUNDUP(C26/C15,0)</td>
+<td>9</td>
+</tr>
+<tr>
+<td>C28</td>
+<td>Mixed spare hours</td>
+<td>C27*C15-C26</td>
+<td>15</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="check-your-work">Check your work</h2>
+<p>100 × 3.25 + 20 = 345 hours or nine posts. With 20 qualified hours, 80 assisted and 20 manual cases need 360 hours. At 140 all assisted, 475 hours require 12 posts and 35 qualified hours.</p>
+<h2 id="decision">Decision</h2>
+<p>Compare 140 cases with 100 plus 50 hours of follow-up. Who can reassign duties and confirm coverage? A full roster leaves no time for an extra handoff. Record who can act and which evidence is still missing.</p>
+</div><p class="source">Original template © 2026 Foundation Books Project · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://foundation-books.github.io/ai-for-public-leaders/">Source</a>. Identify changes when adapting.</p></main>
+<footer><a href="https://foundation-books.github.io/ai-for-public-leaders/">Companion website</a><a href="../../reuse.html">Reuse and credit</a><a href="../../corrections/index.html">Corrections</a><a href="../../updates/index.html">Updates</a><a href="../../manifest.json">File list and SHA-256</a><a href="https://github.com/foundation-books/ai-for-public-leaders">Public GitHub repository</a></footer></body></html>

@@ -1,0 +1,42 @@
+How many posts can cover the work?
+Chapter 15 · W15 · T11
+
+Illustrative data for a fictional teaching case.
+
+Use the same quality standard for both routes. Include stewardship once per week. Round posts up and assisted cases down. The mixed route uses available qualified hours first. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs. Preparation saved cannot exceed manual hours per case. Count stewardship even if the mixed route has no assisted cases while the system is maintained.
+
+Book example · Use column D to try a change.
+C9  Cases per week = 100 (whole count)
+C10  Manual hours per case = 4 (greater than zero)
+C11  Preparation saved (h/case) = 1 (zero or more)
+C12  Validation (h/assisted case) = 0.25 (greater than zero)
+C13  Stewardship (h/week) = 20 (zero or more)
+C14  Follow-up (h/week) = 0 (zero or more)
+C15  Hours per post per week = 40 (greater than zero)
+C16  Qualified hours available = 25 (zero or more)
+
+Input validation
+C17 =IF(AND(COUNT(C9:C16)=8,MIN(C9:C16)>=0,MAX(C9:C16)<=1000000,C9=INT(C9),C10>0,C12>0,C15>0,C11<=C10),"Ready","Check inputs")
+
+With valid inputs, use these formulas in column C. Substitute D for C to compare.
+C18  Hours per assisted case = C10-C11+C12  →  3.25
+C19  Manual route (h/week) = C9*C10+C14  →  400
+C20  All assisted (h/week) = C9*C18+C13+C14  →  345
+C21  Whole posts if all assisted = ROUNDUP(C20/C15,0)  →  9
+C22  Validation needed (h/week) = C9*C12  →  25
+C23  Enough qualified time? = IF(C22<=C16,"Yes","No")  →  Yes
+C24  Assisted within limit (cases) = MIN(C9,INT(C16/C12))  →  100
+C25  Remaining manual cases = C9-C24  →  0
+C26  Mixed route (h/week) = C24*C18+C25*C10+C13+C14  →  345
+C27  Posts for mixed route = ROUNDUP(C26/C15,0)  →  9
+C28  Mixed spare hours = C27*C15-C26  →  15
+
+Check your work
+
+100 × 3.25 + 20 = 345 hours or nine posts. With 20 qualified hours, 80 assisted and 20 manual cases need 360 hours. At 140 all assisted, 475 hours require 12 posts and 35 qualified hours.
+
+Decision
+
+Compare 140 cases with 100 plus 50 hours of follow-up. Who can reassign duties and confirm coverage? A full roster leaves no time for an extra handoff. Record who can act and which evidence is still missing.
+
+Source: Artificial Intelligence for Public Leaders, Foundation Books Project, December 2026. https://foundation-books.github.io/ai-for-public-leaders/ For original templates, credit the source and identify changes. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

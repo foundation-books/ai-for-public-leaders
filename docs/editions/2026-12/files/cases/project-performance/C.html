@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project performance · C · Week 4 · Artificial Intelligence for Public Leaders</title><style>/* Offline and online editions share this stylesheet. */
+:root{--ink:#132e40;--blue:#095767;--line:#c8d3d4;--paper:#fcfaf5;--soft:#e1f0ef;--gold:#ffdc81;--slate:#465965;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.04rem/1.6 system-ui,-apple-system,sans-serif}
+main,nav,footer{width:min(1120px,91%);margin:auto}
+nav,footer,.row{display:flex;flex-wrap:wrap;gap:.45rem 1.5rem;align-items:center}
+nav{padding:1.3rem 0;border-bottom:1px solid var(--ink);font-size:.96rem}
+nav a:first-child{margin-right:auto;font:bold 1.22rem Georgia,serif;color:var(--ink);text-decoration:none}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px;color:#073743}
+:focus-visible{outline:3px solid #c65212;outline-offset:4px}
+.skip{position:absolute;left:1em;top:-8em;background:white;padding:.5rem}.skip:focus{top:0;z-index:5}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.12;text-wrap:balance;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(2.2rem,4.7vw,4rem);max-width:22ch;margin:.4em 0}
+h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:1.25em 0 .45em}
+h3{font-size:1.45rem;margin:1.1em 0 .4em}
+p,li{max-width:74ch;overflow-wrap:anywhere}
+small,.meta{color:var(--slate);font-size:.89rem}
+.k{font-weight:680;letter-spacing:.11em;text-transform:uppercase;font-size:.78rem;color:var(--blue)}
+.intro{display:grid;grid-template-columns:1.4fr 1fr;gap:4%;align-items:center;padding:2.6rem 0 2.9rem}
+.intro h1{max-width:18ch;font-size:clamp(2.6rem,5.6vw,4.85rem)}
+.intro p{max-width:51ch}.intro .meta{margin-top:.74rem}
+.feature{background:var(--ink);color:#fff;padding:1.65rem 2rem 1.9rem;border-top:6px solid var(--gold)}
+.feature h2{margin:.4em 0}.feature a,.feature .k{color:var(--gold)}.feature .meta{color:#d8e6e8}
+.btn{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:.76em 1.18em;font-weight:650;border-radius:4px;line-height:1.35}
+.btn:hover{background:#063947;color:#fff;text-decoration:underline}
+.contents{border-top:1px solid var(--ink);display:flex;flex-wrap:wrap;gap:.52rem 1.38rem;padding:1.15rem 0;font-weight:600}
+section,article,.entry{border-top:1px solid var(--line);padding:.8rem 0 1.3rem;scroll-margin-top:1rem}
+section.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:4%;padding:1.6rem 0}
+.group h2{margin:.18em 0}.group h3:first-child{margin-top:.3em}
+.group>div{min-width:0}.group p{margin:.4em 0 .85em}.group .row{padding:.32em 0}
+.entry{padding:.95rem 0}.entry b{font-size:1.06em}.entry a{font-weight:560}
+.row{margin:.15rem 0}.row .meta{margin-left:auto}
+.read{max-width:880px;padding:2rem 0}.read p{margin:1rem 0}
+.read h2{font-size:1.84rem}.read h3{margin-top:1.4em}
+blockquote,.note{margin:1.4em 0;background:var(--soft);border-left:4px solid var(--blue);padding:.85rem 1.4rem}
+blockquote p:first-child{margin-top:.1em}blockquote p:last-child{margin-bottom:.1em}
+li{margin:.45rem 0} ul,ol{padding-left:1.5rem}
+table{width:100%;border-collapse:collapse;font-size:.96rem;background:white}
+th,td{text-align:left;padding:.6em;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+thead th{background:var(--ink);color:white}tr:nth-child(even){background:#f0f5f4}
+.scroll{overflow:auto;max-width:100%;margin:1.1rem 0} .scroll table{min-width:34rem}
+label{display:flex;flex-direction:column;font-weight:600;gap:.2em}input,select,button{font:inherit;border:1px solid var(--slate);border-radius:3px;background:white;color:var(--ink);padding:.48rem;min-width:0;max-width:100%}
+button{cursor:pointer} .filters{display:grid;grid-template-columns:1.65fr 1fr 1.15fr 1fr auto;gap:.7em;align-items:end;margin:1rem 0}
+[hidden]{display:none!important}.filters label{min-width:0;font-size:.95rem}
+.source{font-size:.95rem;color:var(--slate)}.source a{font-weight:500}
+details{margin:.9em 0}summary{cursor:pointer;color:var(--blue);font-weight:650}
+footer{padding:1.7rem 0 2rem;border-top:1px solid var(--ink);font-size:.93rem;color:var(--slate);margin-top:2.2em}
+footer a:last-child{margin-left:auto}
+@media(max-width:760px){.intro,section.group,.filters{grid-template-columns:100%;gap:1em}.intro{padding-top:1.4rem}.feature{padding:1rem 1.25rem 1.4rem}nav{gap:.65rem 1rem}nav a:first-child{flex-basis:100%}.row{gap:.3rem .6em}.row .meta{margin:0}.group h2{margin-top:0}footer a:last-child{margin:0}.read{padding-top:1.2em}.read h1{overflow-wrap:anywhere}}
+@media print{body{background:white;color:black;font:11pt/1.35 Georgia,serif}nav,footer,.skip,.filters,button,.contents,.btn,.web{display:none!important}main,.read{width:100%;max-width:none;padding:0}p,li{max-width:none}h1{font-size:23pt}h2,.read h2{font-size:16pt}h3{font-size:14pt}h1,h2,h3,summary{break-after:avoid}.scroll{overflow:visible}.scroll table{min-width:0}td,th{font-size:9pt;padding:.28rem}tr,blockquote{break-inside:avoid}a,thead th,.feature,.feature a,.feature .k,.feature .meta{color:black;background:none}.feature{border-top:1px solid}.entry,.intro,section.group{display:block}details>*,details>summary{display:block}p.response{min-height:3em;border-bottom:1px solid #aaa}@page{margin:16mm}}
+
+.newpage{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--ink)}
+.read p,.read h1,.read h2,.read h3,td,th{overflow-wrap:anywhere}
+.paper td:nth-child(3){font-variant-numeric:tabular-nums}
+.entry:first-child{border-top:none;padding-top:.4rem}
+.entry h3{margin-top:.1rem}
+.entry .row a{max-width:83%}
+@media print{
+.newpage,.worksheet h2[id]{break-before:page;margin-top:0;padding-top:0;border-top:none}
+.worksheet h2[id]:first-child{break-before:auto}
+.worksheet p,.paper p{font-size:10pt;line-height:1.23;margin:.42em 0}
+.worksheet p:has(+.response){break-after:avoid}
+.worksheet .response{min-height:1.7em}
+.worksheet .scroll,.paper .scroll{margin:.52rem 0}
+.worksheet td,.worksheet th,.paper td,.paper th{padding:.18rem .3rem}
+.worksheet h2,.paper h2{margin:.8em 0 .4em;font-size:14pt}
+.read:has(.worksheet) h1,.read:has(.paper) h1{font-size:18pt}
+.read:has(.worksheet) p.meta,.read:has(.paper) p.meta{margin:.3em 0}
+.paper td,.paper th{font-size:8.5pt}
+details{break-inside:avoid}
+}
+@media print{.paper td,.paper th{line-height:1.13;padding:.13rem .28rem}.paper h2{margin:.5em 0 .2em}.paper .scroll{margin:.4em 0}.paper p{font-size:9.5pt}.read:has(.paper) p.source{font-size:9pt}.paper h2:nth-of-type(3){break-after:avoid}.worksheet>h2[id^=t01-]{break-before:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="read"><p class="k">Section 13.6, p. 257</p><h1>Project performance · C · Week 4</h1><p class="meta">Foundation Books Project · December 2026 edition · v1.1.0 · December 25, 2026</p><p>Illustrative data for a fictional teaching case.</p>
+<p>Cedar Public Projects Office · Week 4 · Section 13.6, p. 257</p>
+<p>Compare options for the same finished task. Include staff time and a handover test in MP3.</p>
+<p><strong>PRJ-SCOPE, Week 4.</strong> The Cedar Public Projects Office has 24 hours to prepare, review and correct each monthly brief. Compare ways to produce 12 internal briefs in English for the same authorized recipients. Each covers up to 40 milestone lines. All options require the same approved records, sign-off and checks on status, source versions and terminology. Distinguish accepted work, forecasts and unresolved claims. Cite the register version and supporting note and assign follow-up. Officers decide on release, acceptance and date changes. The source owner maintains the register.</p>
+<p><strong>PRJ-OFFERS, template.</strong> Add linked evidence cells and a review checklist to the register. Keep proposed dates separate from signed changes. The entry for project P02 would read “Approved deadline, April 30. Requested deadline, May 31. Decision pending.” A manual dry run with April's records reproduced the count of 31 accepted milestones and flagged that pending extension and unresolved delivery claims. Staff can use and export the spreadsheet without a supplier. They must still maintain sources and resolve conflicts. Comparable times for completed briefs are missing.</p>
+<p><strong>Offer A.</strong> The supplier reports that staff rated 95 of 100 first drafts useful in its own exercise. They summarized one clean document per task in one language. The exercise excluded changed deadlines, source disputes and final checks. The offer includes a five-working-day response to support requests and a PDF export. The supplier has given no demonstration of usable export of source links and review records, or of how the office can retain its checked workflow after a model change.</p>
+<p><strong>Offer B.</strong> The supplier shows a demonstration with two conflicting sources and labels the version beside each citation. This is one example. It offers an editable export of claims and links, a one-working-day response to a support request and notice of changes. The office still needs evidence that export and restoration preserve permissions and version history, that a replacement operator can use the handover, and that a changed version can be tested before use. Neither offer supplies a comparison of completed briefs under these conditions.</p>
+<p><strong>PRJ-LEDGER, estimated first-year inputs on the same scope.</strong></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Template</th>
+<th>Offer A</th>
+<th>Offer B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Annual external fee (USD)</td>
+<td>0</td>
+<td>12,000</td>
+<td>18,000</td>
+</tr>
+<tr>
+<td>One-time external setup (USD)</td>
+<td>600</td>
+<td>6,000</td>
+<td>4,000</td>
+</tr>
+<tr>
+<td>Internal setup, hours</td>
+<td>60</td>
+<td>120</td>
+<td>80</td>
+</tr>
+<tr>
+<td>Monthly preparation and review, hours</td>
+<td>24</td>
+<td>30</td>
+<td>20</td>
+</tr>
+<tr>
+<td>Monthly source maintenance, hours</td>
+<td>10</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Monthly internal support, hours</td>
+<td>3</td>
+<td>8</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Staff time valuation (USD/hour)</td>
+<td>20</td>
+<td>20</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Opening recommendation to test.</strong> “Shortlist A for purchase. It has the lower annual fee and 95 of 100 drafts were useful.” Use the six perspectives in Review a supplier recommendation to test the case for shortlisting Offer A. The operations sponsor may authorize staff time for an internal investigation. The budget and procurement approver decides any purchase after the funding and procurement checks. Internal assurance can challenge the comparison and report unresolved issues to both.</p>
+<h2 id="mp3-options-recommendation-for-project-performance">MP3 options recommendation for project performance</h2>
+<p>Draft a common inquiry asking each provider to handle the same date change and disputed claim. How would it link drafts to sources or connect systems? Challenge its evidence on completed briefs, support and handover. Recommend a route within the review limit.</p>
+<div class="web"><div class="row"><a href="C.md">Editable record</a><span class="meta">MD · 3.9 KB</span></div><div class="row"><a href="C-table-1.csv">Table 1 data</a><span class="meta">CSV · 918 bytes</span></div><a href="index.html">Return to the packet</a></div></main>
+<footer><a href="https://foundation-books.github.io/ai-for-public-leaders/">Companion website</a> · <a href="https://foundation-books.github.io/ai-for-public-leaders/editions/2026-12/reuse.html">Reuse and credit</a></footer></body></html>

@@ -1,0 +1,5 @@
+Illustrative data for a fictional teaching case.
+
+CSV files use UTF-8. Each row repeats the notice, the record set (case and stage) and the evidence cutoff. The remaining fields follow the original column headings and units in the same numbered table. Read an ID or date as text. Amounts are in USD. Counts are whole observations unless the table specifies a rate. An empty field or dash supplies no value. Summary rows repeat component totals. Exclude them before summing. Text in parentheses can identify a subset. See the accompanying record before comparing columns.
+
+Source: Artificial Intelligence for Public Leaders, Foundation Books Project, December 2026. https://foundation-books.github.io/ai-for-public-leaders/ For original templates, credit the source and identify changes. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

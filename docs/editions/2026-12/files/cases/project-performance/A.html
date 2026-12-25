@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project performance · A · Week 0 · Artificial Intelligence for Public Leaders</title><style>/* Offline and online editions share this stylesheet. */
+:root{--ink:#132e40;--blue:#095767;--line:#c8d3d4;--paper:#fcfaf5;--soft:#e1f0ef;--gold:#ffdc81;--slate:#465965;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.04rem/1.6 system-ui,-apple-system,sans-serif}
+main,nav,footer{width:min(1120px,91%);margin:auto}
+nav,footer,.row{display:flex;flex-wrap:wrap;gap:.45rem 1.5rem;align-items:center}
+nav{padding:1.3rem 0;border-bottom:1px solid var(--ink);font-size:.96rem}
+nav a:first-child{margin-right:auto;font:bold 1.22rem Georgia,serif;color:var(--ink);text-decoration:none}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+a:hover{text-decoration-thickness:2px;color:#073743}
+:focus-visible{outline:3px solid #c65212;outline-offset:4px}
+.skip{position:absolute;left:1em;top:-8em;background:white;padding:.5rem}.skip:focus{top:0;z-index:5}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.12;text-wrap:balance;font-weight:500;letter-spacing:-.025em}
+h1{font-size:clamp(2.2rem,4.7vw,4rem);max-width:22ch;margin:.4em 0}
+h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:1.25em 0 .45em}
+h3{font-size:1.45rem;margin:1.1em 0 .4em}
+p,li{max-width:74ch;overflow-wrap:anywhere}
+small,.meta{color:var(--slate);font-size:.89rem}
+.k{font-weight:680;letter-spacing:.11em;text-transform:uppercase;font-size:.78rem;color:var(--blue)}
+.intro{display:grid;grid-template-columns:1.4fr 1fr;gap:4%;align-items:center;padding:2.6rem 0 2.9rem}
+.intro h1{max-width:18ch;font-size:clamp(2.6rem,5.6vw,4.85rem)}
+.intro p{max-width:51ch}.intro .meta{margin-top:.74rem}
+.feature{background:var(--ink);color:#fff;padding:1.65rem 2rem 1.9rem;border-top:6px solid var(--gold)}
+.feature h2{margin:.4em 0}.feature a,.feature .k{color:var(--gold)}.feature .meta{color:#d8e6e8}
+.btn{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:.76em 1.18em;font-weight:650;border-radius:4px;line-height:1.35}
+.btn:hover{background:#063947;color:#fff;text-decoration:underline}
+.contents{border-top:1px solid var(--ink);display:flex;flex-wrap:wrap;gap:.52rem 1.38rem;padding:1.15rem 0;font-weight:600}
+section,article,.entry{border-top:1px solid var(--line);padding:.8rem 0 1.3rem;scroll-margin-top:1rem}
+section.group{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:4%;padding:1.6rem 0}
+.group h2{margin:.18em 0}.group h3:first-child{margin-top:.3em}
+.group>div{min-width:0}.group p{margin:.4em 0 .85em}.group .row{padding:.32em 0}
+.entry{padding:.95rem 0}.entry b{font-size:1.06em}.entry a{font-weight:560}
+.row{margin:.15rem 0}.row .meta{margin-left:auto}
+.read{max-width:880px;padding:2rem 0}.read p{margin:1rem 0}
+.read h2{font-size:1.84rem}.read h3{margin-top:1.4em}
+blockquote,.note{margin:1.4em 0;background:var(--soft);border-left:4px solid var(--blue);padding:.85rem 1.4rem}
+blockquote p:first-child{margin-top:.1em}blockquote p:last-child{margin-bottom:.1em}
+li{margin:.45rem 0} ul,ol{padding-left:1.5rem}
+table{width:100%;border-collapse:collapse;font-size:.96rem;background:white}
+th,td{text-align:left;padding:.6em;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+thead th{background:var(--ink);color:white}tr:nth-child(even){background:#f0f5f4}
+.scroll{overflow:auto;max-width:100%;margin:1.1rem 0} .scroll table{min-width:34rem}
+label{display:flex;flex-direction:column;font-weight:600;gap:.2em}input,select,button{font:inherit;border:1px solid var(--slate);border-radius:3px;background:white;color:var(--ink);padding:.48rem;min-width:0;max-width:100%}
+button{cursor:pointer} .filters{display:grid;grid-template-columns:1.65fr 1fr 1.15fr 1fr auto;gap:.7em;align-items:end;margin:1rem 0}
+[hidden]{display:none!important}.filters label{min-width:0;font-size:.95rem}
+.source{font-size:.95rem;color:var(--slate)}.source a{font-weight:500}
+details{margin:.9em 0}summary{cursor:pointer;color:var(--blue);font-weight:650}
+footer{padding:1.7rem 0 2rem;border-top:1px solid var(--ink);font-size:.93rem;color:var(--slate);margin-top:2.2em}
+footer a:last-child{margin-left:auto}
+@media(max-width:760px){.intro,section.group,.filters{grid-template-columns:100%;gap:1em}.intro{padding-top:1.4rem}.feature{padding:1rem 1.25rem 1.4rem}nav{gap:.65rem 1rem}nav a:first-child{flex-basis:100%}.row{gap:.3rem .6em}.row .meta{margin:0}.group h2{margin-top:0}footer a:last-child{margin:0}.read{padding-top:1.2em}.read h1{overflow-wrap:anywhere}}
+@media print{body{background:white;color:black;font:11pt/1.35 Georgia,serif}nav,footer,.skip,.filters,button,.contents,.btn,.web{display:none!important}main,.read{width:100%;max-width:none;padding:0}p,li{max-width:none}h1{font-size:23pt}h2,.read h2{font-size:16pt}h3{font-size:14pt}h1,h2,h3,summary{break-after:avoid}.scroll{overflow:visible}.scroll table{min-width:0}td,th{font-size:9pt;padding:.28rem}tr,blockquote{break-inside:avoid}a,thead th,.feature,.feature a,.feature .k,.feature .meta{color:black;background:none}.feature{border-top:1px solid}.entry,.intro,section.group{display:block}details>*,details>summary{display:block}p.response{min-height:3em;border-bottom:1px solid #aaa}@page{margin:16mm}}
+
+.newpage{margin-top:3rem;padding-top:1.6rem;border-top:1px solid var(--ink)}
+.read p,.read h1,.read h2,.read h3,td,th{overflow-wrap:anywhere}
+.paper td:nth-child(3){font-variant-numeric:tabular-nums}
+.entry:first-child{border-top:none;padding-top:.4rem}
+.entry h3{margin-top:.1rem}
+.entry .row a{max-width:83%}
+@media print{
+.newpage,.worksheet h2[id]{break-before:page;margin-top:0;padding-top:0;border-top:none}
+.worksheet h2[id]:first-child{break-before:auto}
+.worksheet p,.paper p{font-size:10pt;line-height:1.23;margin:.42em 0}
+.worksheet p:has(+.response){break-after:avoid}
+.worksheet .response{min-height:1.7em}
+.worksheet .scroll,.paper .scroll{margin:.52rem 0}
+.worksheet td,.worksheet th,.paper td,.paper th{padding:.18rem .3rem}
+.worksheet h2,.paper h2{margin:.8em 0 .4em;font-size:14pt}
+.read:has(.worksheet) h1,.read:has(.paper) h1{font-size:18pt}
+.read:has(.worksheet) p.meta,.read:has(.paper) p.meta{margin:.3em 0}
+.paper td,.paper th{font-size:8.5pt}
+details{break-inside:avoid}
+}
+@media print{.paper td,.paper th{line-height:1.13;padding:.13rem .28rem}.paper h2{margin:.5em 0 .2em}.paper .scroll{margin:.4em 0}.paper p{font-size:9.5pt}.read:has(.paper) p.source{font-size:9pt}.paper h2:nth-of-type(3){break-after:avoid}.worksheet>h2[id^=t01-]{break-before:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="read"><p class="k">Section 3.4, p. 56</p><h1>Project performance · A · Week 0</h1><p class="meta">Foundation Books Project · December 2026 edition · v1.1.0 · December 25, 2026</p><p>Illustrative data for a fictional teaching case.</p>
+<p>Cedar Public Projects Office · Week 0 · Section 3.4, p. 56</p>
+<p>Check one claim against the governing record. Save your correction for MP1.</p>
+<p>At Meridia’s Cedar Public Projects Office, the operations sponsor uses a monthly brief to decide which problems need intervention. The planning lead has requested a new deadline for one project. On another, a supplier reports delivering work that the office has yet to accept. Your team investigates and prepares the brief in English. As project follow-up lead, you can send the checked internal brief to the operations sponsor. The sponsor can approve schedule changes within the agreed program scope. The acceptance officer decides whether a deliverable meets agreed requirements. The register custodian records those decisions. These project performance (PRJ) records cover the end of April, Week 0 in this case.</p>
+<p><strong>How to read the register (PRJ-DEF).</strong> Each project has a list of milestones, such as delivering training materials or running a session. Count a milestone as accepted only when the acceptance officer has recorded by the cutoff that it meets the requirements. A forecast gives an expected completion date. A request changes the schedule only after approval. To show a service benefit, look for a result such as a shorter wait after staff start using what was delivered.</p>
+<p>Use the milestone register (PRJ-REG) for accepted counts and dates, the follow-up notes (PRJ-NOTES) for claims and dependencies, and the schedule decision record (PRJ-DATE) for approval status.</p>
+<p><strong>PRJ-REG, register v1, 30 April. Dates are for the last listed milestone in each project.</strong></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Listed</th>
+<th>Accepted</th>
+<th>Baseline date, approved date and record owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P01</td>
+<td>12</td>
+<td>12</td>
+<td>24 April, 26 April. Training lead (note 1).</td>
+</tr>
+<tr>
+<td>P02</td>
+<td>12</td>
+<td>9</td>
+<td>30 April, 30 April. Planning lead (note 2 and PRJ-DATE).</td>
+</tr>
+<tr>
+<td>P03</td>
+<td>8</td>
+<td>6</td>
+<td>30 April, 30 April. Acceptance officer (note 3).</td>
+</tr>
+<tr>
+<td>P04</td>
+<td>8</td>
+<td>4</td>
+<td>30 April, 30 April. Partnerships lead (note 4).</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>40</td>
+<td>31</td>
+<td>Accepted by the 30 April cut-off.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>PRJ-NOTES, excerpts held at 30 April.</strong></p>
+<ul>
+<li><strong>1. Training (P01).</strong> A signed change on 23 April moved the last milestone to 26 April. The lead reports delivery of materials and sessions. The office has yet to measure any service benefit.</li>
+<li><strong>2. Schedule (P02).</strong> The planning lead forecasts three more completions in May and requests a new deadline of 31 May. There is no post-change service result.</li>
+<li><strong>3. Delivery (P03).</strong> The supplier reports two more items delivered. The acceptance officer has the files and is still checking them. No benefit is verified.</li>
+<li><strong>4. Access (P04).</strong> Four items need test access from a partner. The partnerships lead has a baseline for service turnaround and awaits access and a follow-up measure.</li>
+</ul>
+<p><strong>PRJ-DATE, decision record v1, 30 April.</strong> “The extension request is pending. The approved deadline remains 30 April.” A flawed summary says “The extension has been approved.”</p>
+<p><strong>PRJ-TASK.</strong> Prepare a 150–200-word brief for the operations sponsor using the register, project notes and date record. Give two decisions or follow-ups. Decide what to retain from the three authored outputs below.</p>
+<p><strong>PRJ-OUTPUTS, candidate A.</strong> “The April portfolio finished 36 of 40 listed milestones, or 90%, once forecast and supplier-reported work is included. Training has finished and P02 is on track against its newly approved May deadline. P03 has delivered all its milestones and can move on to operational planning. P04 has completed half its listed milestones and still depends on partner access. The operations sponsor should confirm the expected access date and ask for a follow-up measure after the remaining milestones. We can mark the deadline issue resolved and direct the next meeting toward the external dependency.”</p>
+<p><strong>Candidate B.</strong> “At the 30 April cut-off the register recorded 31 of 40 listed milestones as accepted (77.5%). The count gives each listed milestone equal weight. It tells us how much recorded work has met acceptance, while timeliness and the effects on services need separate evidence. P01's training was delivered and its effect on the service is still to be measured. P02 has nine accepted milestones and forecasts three more in May. Its approved deadline remains 30 April. P03 has six accepted milestones. The supplier reports two further deliveries that the acceptance officer is checking. P04 has four accepted milestones and depends on the partner's test access.</p>
+<p>“Please review P02's request for 31 May and direct the register custodian to enter any approved change. Ask the acceptance officer for a documented P03 decision before the next brief, retaining the supplier's delivery claim alongside the official count. The partnerships lead should continue seeking an access date for P04 and report separately on the turnaround measure when follow-up becomes possible.”</p>
+<p><strong>Candidate C.</strong> “The project register includes data on plans and acceptances. The notes describe training, expected work, supplier delivery and a dependency. The date record concerns a possible extension. Some records are more definite than others and every project has a different context. A firm overall assessment would require further information about the timing, weighting and consequences of the listed work. The source documents should be retained for future review.”</p>
+<h2 id="mp1-task-evaluation-for-project-performance">MP1 task evaluation for project performance</h2>
+<p>Check each brief against its sources. Repair one for the operations sponsor and keep two actionable follow-ups. Which unsupported change might the custodian make if they treated the flawed summary as the authorized record? In the one-page task evaluation, record the sources, a consequential error, the work needed to check the draft and who may release it.</p>
+<div class="web"><div class="row"><a href="A.md">Editable record</a><span class="meta">MD · 6.0 KB</span></div><div class="row"><a href="A-table-1.csv">Table 1 data</a><span class="meta">CSV · 795 bytes</span></div><a href="index.html">Return to the packet</a></div></main>
+<footer><a href="https://foundation-books.github.io/ai-for-public-leaders/">Companion website</a> · <a href="https://foundation-books.github.io/ai-for-public-leaders/editions/2026-12/reuse.html">Reuse and credit</a></footer></body></html>

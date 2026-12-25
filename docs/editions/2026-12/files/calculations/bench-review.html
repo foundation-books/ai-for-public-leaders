@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can staff check every flag? · Artificial Intelligence for Public Leaders</title><link rel="stylesheet" href="../../assets/reader.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><nav aria-label="Companion"><a href="../../index.html">Foundation Books</a><a href="../../index.html#decide">Decision tools</a><a href="../../index.html#project">Projects</a><a href="../../evidence/index.html">Evidence</a><a href="../../corrections/index.html">Corrections</a></nav>
+<main id="main" class="read"><p class="k">Chapter 12 · Exercise 12.3 · T08</p><h1>Can staff check every flag?</h1><p class="meta">Foundation Books Project · December 2026 edition · v1.1.0 · December 25, 2026</p><div class="paper"><p>Illustrative data for a fictional teaching case.</p>
+<p>Count benches once in four groups. Compare flags with the reference condition. Divide the available staff time by minutes per review and round down. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs. A fraction with a zero denominator is undefined.</p>
+<h2 id="start">Start</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Input</th>
+<th>Book example</th>
+<th>Condition</th>
+<th>My value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C9</td>
+<td>Flagged, priority (benches)</td>
+<td>18</td>
+<td>whole count</td>
+<td></td>
+</tr>
+<tr>
+<td>C10</td>
+<td>Flagged, other (benches)</td>
+<td>18</td>
+<td>whole count</td>
+<td></td>
+</tr>
+<tr>
+<td>C11</td>
+<td>Unflagged, priority (benches)</td>
+<td>6</td>
+<td>whole count</td>
+<td></td>
+</tr>
+<tr>
+<td>C12</td>
+<td>Unflagged, other (benches)</td>
+<td>78</td>
+<td>whole count</td>
+<td></td>
+</tr>
+<tr>
+<td>C13</td>
+<td>Available staff-minutes</td>
+<td>240</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C14</td>
+<td>Staff-minutes per review</td>
+<td>10</td>
+<td>greater than zero</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="calculate">Calculate</h2>
+<p>Use the cell labels to follow each formula on paper. INT rounds down. ROUNDUP rounds up. MIN chooses the smaller number. IF chooses the first result when the test holds and the second otherwise.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Result</th>
+<th>Formula for valid inputs</th>
+<th>Book check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C16</td>
+<td>Flagged benches</td>
+<td>C9+C10</td>
+<td>36</td>
+</tr>
+<tr>
+<td>C17</td>
+<td>Priority benches</td>
+<td>C9+C11</td>
+<td>24</td>
+</tr>
+<tr>
+<td>C18</td>
+<td>Precision among flags</td>
+<td>IF(C16=0,"undefined",C9/C16)</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>C19</td>
+<td>Recall among priority benches</td>
+<td>IF(C17=0,"undefined",C9/C17)</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>C20</td>
+<td>Review demand (staff-minutes)</td>
+<td>C16*C14</td>
+<td>360</td>
+</tr>
+<tr>
+<td>C21</td>
+<td>Whole reviews available</td>
+<td>INT(C13/C14)</td>
+<td>24</td>
+</tr>
+<tr>
+<td>C22</td>
+<td>Flags staff can review</td>
+<td>MIN(C21,C16)</td>
+<td>24</td>
+</tr>
+<tr>
+<td>C23</td>
+<td>Flags left to check</td>
+<td>C16-C22</td>
+<td>12</td>
+</tr>
+<tr>
+<td>C24</td>
+<td>Total benches</td>
+<td>SUM(C9:C12)</td>
+<td>120</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="check-your-work">Check your work</h2>
+<p>18 ÷ 36 = 50% precision. 18 ÷ 24 = 75% recall. 240 ÷ 10 gives 24 reviews, leaving 12 flags. At 12 minutes each, just 20 fit.</p>
+<h2 id="decision">Decision</h2>
+<p>Which flags should the service owner check first? Record queue order and outcomes. The matrix cannot tell you exactly how many priority benches a partial review finds. Record who can act and which evidence is still missing.</p>
+</div><p class="source">Original template © 2026 Foundation Books Project · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://foundation-books.github.io/ai-for-public-leaders/">Source</a>. Identify changes when adapting.</p></main>
+<footer><a href="https://foundation-books.github.io/ai-for-public-leaders/">Companion website</a><a href="../../reuse.html">Reuse and credit</a><a href="../../corrections/index.html">Corrections</a><a href="../../updates/index.html">Updates</a><a href="../../manifest.json">File list and SHA-256</a><a href="https://github.com/foundation-books/ai-for-public-leaders">Public GitHub repository</a></footer></body></html>

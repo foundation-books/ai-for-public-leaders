@@ -1,0 +1,4 @@
+Fictional data notice,Record set,Cutoff,Manual result,Assisted pass,Assisted fail,Total
+Illustrative data for a fictional teaching case.,Education D1,"October 20, 2027",Pass,88,0,88
+Illustrative data for a fictional teaching case.,Education D1,"October 20, 2027",Fail,4,4,8
+Illustrative data for a fictional teaching case.,Education D1,"October 20, 2027",Total,92,4,96

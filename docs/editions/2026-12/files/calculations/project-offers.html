@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which offer fits the brief? · Artificial Intelligence for Public Leaders</title><link rel="stylesheet" href="../../assets/reader.css"></head><body>
+<a class="skip" href="#main">Skip to content</a><nav aria-label="Companion"><a href="../../index.html">Foundation Books</a><a href="../../index.html#decide">Decision tools</a><a href="../../index.html#project">Projects</a><a href="../../evidence/index.html">Evidence</a><a href="../../corrections/index.html">Corrections</a></nav>
+<main id="main" class="read"><p class="k">Chapter 13 · PRJ-LEDGER · T09</p><h1>Which offer fits the brief?</h1><p class="meta">Foundation Books Project · December 2026 edition · v1.1.0 · December 25, 2026</p><div class="paper"><p>Illustrative data for a fictional teaching case.</p>
+<p>Compare 12 monthly briefs of equal scope. Count staff time separately from cash. Only preparation and review use the brief limit. Enter any extra B hours as annual support. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs.</p>
+<h2 id="start">Start</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Input</th>
+<th>Book example</th>
+<th>Condition</th>
+<th>My value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C9</td>
+<td>Hours per brief allowed</td>
+<td>24</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C10</td>
+<td>Staff valuation (USD/hour)</td>
+<td>20</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C11</td>
+<td>Template annual fee (USD)</td>
+<td>0</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C12</td>
+<td>Template setup cash (USD)</td>
+<td>600</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C13</td>
+<td>Template setup (hours)</td>
+<td>60</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C14</td>
+<td>Template brief (h/month)</td>
+<td>24</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C15</td>
+<td>Template maintenance (h/month)</td>
+<td>10</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C16</td>
+<td>Template support (h/month)</td>
+<td>3</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C17</td>
+<td>A annual fee (USD)</td>
+<td>12,000</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C18</td>
+<td>A setup cash (USD)</td>
+<td>6,000</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C19</td>
+<td>A setup (hours)</td>
+<td>120</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C20</td>
+<td>A brief (h/month)</td>
+<td>30</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C21</td>
+<td>A maintenance (h/month)</td>
+<td>10</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C22</td>
+<td>A support (h/month)</td>
+<td>8</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C23</td>
+<td>B annual fee (USD)</td>
+<td>18,000</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C24</td>
+<td>B setup cash (USD)</td>
+<td>4,000</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C25</td>
+<td>B setup (hours)</td>
+<td>80</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C26</td>
+<td>B brief (h/month)</td>
+<td>20</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C27</td>
+<td>B maintenance (h/month)</td>
+<td>10</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C28</td>
+<td>B support (h/month)</td>
+<td>4</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+<tr>
+<td>C29</td>
+<td>B extra support (h/year)</td>
+<td>0</td>
+<td>zero or more</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="calculate">Calculate</h2>
+<p>Use the cell labels to follow each formula on paper. INT rounds down. ROUNDUP rounds up. MIN chooses the smaller number. IF chooses the first result when the test holds and the second otherwise.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Result</th>
+<th>Formula for valid inputs</th>
+<th>Book check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C31</td>
+<td>Template cash (USD)</td>
+<td>C11+C12</td>
+<td>600</td>
+</tr>
+<tr>
+<td>C32</td>
+<td>A cash (USD)</td>
+<td>C17+C18</td>
+<td>18000</td>
+</tr>
+<tr>
+<td>C33</td>
+<td>B cash (USD)</td>
+<td>C23+C24</td>
+<td>22000</td>
+</tr>
+<tr>
+<td>C34</td>
+<td>Template effort (hours)</td>
+<td>C13+12*SUM(C14:C16)</td>
+<td>504</td>
+</tr>
+<tr>
+<td>C35</td>
+<td>A effort (hours)</td>
+<td>C19+12*SUM(C20:C22)</td>
+<td>696</td>
+</tr>
+<tr>
+<td>C36</td>
+<td>B effort (hours)</td>
+<td>C25+12*SUM(C26:C28)+C29</td>
+<td>488</td>
+</tr>
+<tr>
+<td>C37</td>
+<td>Template total (USD)</td>
+<td>C31+C34*C10</td>
+<td>10680</td>
+</tr>
+<tr>
+<td>C38</td>
+<td>A total (USD)</td>
+<td>C32+C35*C10</td>
+<td>31920</td>
+</tr>
+<tr>
+<td>C39</td>
+<td>B total (USD)</td>
+<td>C33+C36*C10</td>
+<td>31760</td>
+</tr>
+<tr>
+<td>C40</td>
+<td>Template fits brief limit</td>
+<td>IF(C14&lt;=C9,"Yes","No")</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>C41</td>
+<td>A fits brief limit</td>
+<td>IF(C20&lt;=C9,"Yes","No")</td>
+<td>No</td>
+</tr>
+<tr>
+<td>C42</td>
+<td>B fits brief limit</td>
+<td>IF(C26&lt;=C9,"Yes","No")</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>C43</td>
+<td>A versus B total</td>
+<td>IF(C38=C39,"Tie",IF(C38&lt;C39,"A lower","B lower"))</td>
+<td>B lower</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="check-your-work">Check your work</h2>
+<p>B costs USD 22,000 + (80 + 12 × 34) × 20 = 31,760. Eight extra B hours tie A at 31,920. A requires 30 hours against 24. The template fits at 10,680.</p>
+<h2 id="decision">Decision</h2>
+<p>What should procurement ask a replacement operator to demonstrate? Compare checked briefs and witness export and recovery before recommending a purchase. Record who can act and which evidence is still missing.</p>
+</div><p class="source">Original template © 2026 Foundation Books Project · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://foundation-books.github.io/ai-for-public-leaders/">Source</a>. Identify changes when adapting.</p></main>
+<footer><a href="https://foundation-books.github.io/ai-for-public-leaders/">Companion website</a><a href="../../reuse.html">Reuse and credit</a><a href="../../corrections/index.html">Corrections</a><a href="../../updates/index.html">Updates</a><a href="../../manifest.json">File list and SHA-256</a><a href="https://github.com/foundation-books/ai-for-public-leaders">Public GitHub repository</a></footer></body></html>

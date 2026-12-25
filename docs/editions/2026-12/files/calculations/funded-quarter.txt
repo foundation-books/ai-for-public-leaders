@@ -1,0 +1,37 @@
+Can we cover this quarter?
+Chapter 7 · Exercises 7.4–7.5 · T05
+
+Illustrative data for a fictional teaching case.
+
+Check the hours for letters and the cash ceiling. Both routes meet quality requirements. Enter checking time in minutes, so 3 min 15 s is 3.25. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs.
+
+Book example · Use column D to try a change.
+C9  Replies this quarter = 4800 (whole count)
+C10  Preparation saved (min/reply) = 5 (zero or more)
+C11  Extra checking (min/reply) = 3 (zero or more)
+C12  Support (hours/quarter) = 40 (zero or more)
+C13  Hours needed = 100 (zero or more)
+C14  Available cash (USD) = 3500 (zero or more)
+C15  Assistant cost (USD) = 3000 (zero or more)
+C16  Template cost (USD) = 1800 (zero or more)
+C17  Template net hours = 90 (zero or more)
+
+Input validation
+C18 =IF(AND(COUNT(C9:C17)=9,MIN(C9:C17)>=0,MAX(C9:C17)<=1000000,C9=INT(C9)),"Ready","Check inputs")
+
+With valid inputs, use these formulas in column C. Substitute D for C to compare.
+C19  Assistant hours before support = C9*(C10-C11)/60  →  160
+C20  Net hours after support = C19-C12  →  120
+C21  Assistant meets both limits = IF(AND(C20>=C13,C15<=C14),"Yes","No")  →  Yes
+C22  Template meets both limits = IF(AND(C17>=C13,C16<=C14),"Yes","No")  →  No
+C23  Which routes qualify? = IF(C21="Yes",IF(C22="Yes","Both","Assistant"),IF(C22="Yes","Template","Neither"))  →  Assistant
+
+Check your work
+
+4,800 × (5 − 3) ÷ 60 − 40 = 120 hours. USD 3,000 fits. At 3.25 minutes exactly 100 hours remain. At four, just 40 remain. The template supplies 90 hours.
+
+Decision
+
+What could the service owner promise if checks took four minutes? Time complete replies and confirm who can assign the hours. Savings alone tell you little about waits. Record who can act and which evidence is still missing.
+
+Source: Artificial Intelligence for Public Leaders, Foundation Books Project, December 2026. https://foundation-books.github.io/ai-for-public-leaders/ For original templates, credit the source and identify changes. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

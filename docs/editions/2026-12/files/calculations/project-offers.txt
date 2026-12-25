@@ -1,0 +1,57 @@
+Which offer fits the brief?
+Chapter 13 · PRJ-LEDGER · T09
+
+Illustrative data for a fictional teaching case.
+
+Compare 12 monthly briefs of equal scope. Count staff time separately from cash. Only preparation and review use the brief limit. Enter any extra B hours as annual support. Enter values no greater than 1,000,000. Avoid blank cells. Check inputs means a number or condition needs attention. Calculations use unrounded inputs.
+
+Book example · Use column D to try a change.
+C9  Hours per brief allowed = 24 (zero or more)
+C10  Staff valuation (USD/hour) = 20 (zero or more)
+C11  Template annual fee (USD) = 0 (zero or more)
+C12  Template setup cash (USD) = 600 (zero or more)
+C13  Template setup (hours) = 60 (zero or more)
+C14  Template brief (h/month) = 24 (zero or more)
+C15  Template maintenance (h/month) = 10 (zero or more)
+C16  Template support (h/month) = 3 (zero or more)
+C17  A annual fee (USD) = 12000 (zero or more)
+C18  A setup cash (USD) = 6000 (zero or more)
+C19  A setup (hours) = 120 (zero or more)
+C20  A brief (h/month) = 30 (zero or more)
+C21  A maintenance (h/month) = 10 (zero or more)
+C22  A support (h/month) = 8 (zero or more)
+C23  B annual fee (USD) = 18000 (zero or more)
+C24  B setup cash (USD) = 4000 (zero or more)
+C25  B setup (hours) = 80 (zero or more)
+C26  B brief (h/month) = 20 (zero or more)
+C27  B maintenance (h/month) = 10 (zero or more)
+C28  B support (h/month) = 4 (zero or more)
+C29  B extra support (h/year) = 0 (zero or more)
+
+Input validation
+C30 =IF(AND(COUNT(C9:C29)=21,MIN(C9:C29)>=0,MAX(C9:C29)<=1000000),"Ready","Check inputs")
+
+With valid inputs, use these formulas in column C. Substitute D for C to compare.
+C31  Template cash (USD) = C11+C12  →  600
+C32  A cash (USD) = C17+C18  →  18000
+C33  B cash (USD) = C23+C24  →  22000
+C34  Template effort (hours) = C13+12*SUM(C14:C16)  →  504
+C35  A effort (hours) = C19+12*SUM(C20:C22)  →  696
+C36  B effort (hours) = C25+12*SUM(C26:C28)+C29  →  488
+C37  Template total (USD) = C31+C34*C10  →  10680
+C38  A total (USD) = C32+C35*C10  →  31920
+C39  B total (USD) = C33+C36*C10  →  31760
+C40  Template fits brief limit = IF(C14<=C9,"Yes","No")  →  Yes
+C41  A fits brief limit = IF(C20<=C9,"Yes","No")  →  No
+C42  B fits brief limit = IF(C26<=C9,"Yes","No")  →  Yes
+C43  A versus B total = IF(C38=C39,"Tie",IF(C38<C39,"A lower","B lower"))  →  B lower
+
+Check your work
+
+B costs USD 22,000 + (80 + 12 × 34) × 20 = 31,760. Eight extra B hours tie A at 31,920. A requires 30 hours against 24. The template fits at 10,680.
+
+Decision
+
+What should procurement ask a replacement operator to demonstrate? Compare checked briefs and witness export and recovery before recommending a purchase. Record who can act and which evidence is still missing.
+
+Source: Artificial Intelligence for Public Leaders, Foundation Books Project, December 2026. https://foundation-books.github.io/ai-for-public-leaders/ For original templates, credit the source and identify changes. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
